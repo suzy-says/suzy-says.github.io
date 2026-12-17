@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search — My Games Site</title>
+    <meta name="robots" content="noindex,follow">
+    <meta name="theme-color" content="#E2A64F">
+    <meta name="description" content="Search for games on My Games Site.">
+    <link rel="canonical" href="https://suzy-says.github.io/search/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Search — My Games Site">
+    <meta property="og:description" content="Search for games on My Games Site.">
+    <meta property="og:url" content="https://suzy-says.github.io/search/">
+    <meta property="og:site_name" content="My Games Site">
+    <meta name="twitter:title" content="Search — My Games Site">
+    <meta name="twitter:description" content="Search for games on My Games Site.">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="/assets/style.css?v=tei21w">
+    <noscript><style>.views{display:none}</style></noscript>
+    <style>:root{--c-bg:#0E0A09;--c-panel:#1E1613;--c-panel2:#281D19;--c-panel3:#34251F;--c-text:#ECDFCC;--c-muted:#A3907D;--c-accent:#E2A64F;--c-accent-text:#1A110B;--thumb-w:125px;--thumb-h:125px;}</style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://suzy-says.github.io/search/#webpage","url":"https://suzy-says.github.io/search/","name":"Search — My Games Site","isPartOf":{"@id":"https://suzy-says.github.io/#website"},"description":"Search for games on My Games Site.","inLanguage":"en-US","breadcrumb":{"@id":"https://suzy-says.github.io/search/#breadcrumb"},"author":{"@id":"https://suzy-says.github.io/#organization"},"publisher":{"@id":"https://suzy-says.github.io/#organization"}},{"@type":"BreadcrumbList","@id":"https://suzy-says.github.io/search/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://suzy-says.github.io/"},{"@type":"ListItem","position":2,"name":"Search"}]},{"@type":"WebSite","@id":"https://suzy-says.github.io/#website","url":"https://suzy-says.github.io/","name":"My Games Site","description":"Play My Games Site free online, no download, right in your browser.","publisher":{"@id":"https://suzy-says.github.io/#organization"},"inLanguage":"en-US"},{"@type":"Organization","@id":"https://suzy-says.github.io/#organization","name":"My Games Site","url":"https://suzy-says.github.io/","contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://suzy-says.github.io/contact-us/"}}]}</script>
+</head>
+<body>
+<header class="header"><div class="container"><div class="header__content"><div class="logo"><a href="/" title="My Games Site"><span class="text-logo">My Games Site</span></a></div><form class="search" action="/search/" role="search"><div class="search-container"><input type="search" class="search-input" value="" name="s" placeholder="Search game..." aria-label="Search games"><button class="btn-search" type="submit"><span>Search</span></button></div></form><div class="menu"><button class="btn-menu js--open-menu" aria-label="Menu"><span class="hamburger"><span></span><span></span><span></span></span><span class="text">Menu</span></button><nav aria-label="Main"><ul></ul></nav></div></div></div></header><div class="page"><div class="container"><div class="content"><main class="main"><div class="block-title"><h1 id="searchTitle">Search</h1></div><div class="catalog"><div class="catalog__list" id="searchResults"></div></div></main></div></div></div><footer class="footer"><div class="container"><div class="footer__content"><div class="logo"><a href="/"><span class="text-logo">My Games Site</span></a></div><div class="privacy"><ul><li><a href="/about-us/">About Us</a></li><li><a href="/contact-us/">Contact Us</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/dmca/">DMCA</a></li><li><a href="/terms-of-service/">Terms of Service</a></li></ul></div></div></div></footer><script src="/assets/site.js?v=tei21w"></script><script>(function(){var DATA=[];function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}var params=new URLSearchParams(location.search);var q=(params.get("s")||params.get("q")||"").trim();var titleEl=document.getElementById("searchTitle");var resultsEl=document.getElementById("searchResults");var searchBox=document.querySelector(".search-input");if(searchBox && q) searchBox.value=q;function card(g){return '<div class="game-card"><div class="thumb"><a href="/'+g.s+'/"><img src="'+esc(g.i)+'" width="125" height="125" loading="lazy" alt="'+esc(g.n)+'" title="'+esc(g.n)+'"></a></div>'+'<div class="name"><a href="/'+g.s+'/">'+esc(g.n)+'</a></div></div>';}var sugg=DATA.slice(0,12).map(card).join("");var tail=sugg?", or try one of these games:":".";if(!q){titleEl.textContent="Search";resultsEl.innerHTML="<p class=\"search-empty\">Type something into the search box above"+(sugg?", or try one of these games:":".")+"</p>"+sugg;} else {titleEl.textContent="Search results for \""+q+"\"";var needle=q.toLowerCase();var matches=DATA.filter(function(g){ return g.n.toLowerCase().indexOf(needle)!==-1; });if(!matches.length){titleEl.textContent="Nothing found";resultsEl.innerHTML="<p class=\"search-empty\">No games found for \""+esc(q)+"\". <a href=\"/\">Go back to the homepage</a>"+tail+"</p>"+sugg;} else {resultsEl.innerHTML=matches.map(card).join("");}}})();</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://suzy-says.github.io/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://suzy-says.github.io/about-us/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://suzy-says.github.io/contact-us/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://suzy-says.github.io/privacy-policy/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://suzy-says.github.io/dmca/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://suzy-says.github.io/terms-of-service/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+</urlset>

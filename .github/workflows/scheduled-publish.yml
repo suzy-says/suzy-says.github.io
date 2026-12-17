@@ -1,0 +1,23 @@
+# Made by Games Site Builder (desktop). Publishes scheduled games — do not edit.
+name: Scheduled publish
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: scheduled-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish games that are due
+        env:
+          SCHEDULE_KEY: ${{ secrets.SCHEDULE_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: node .schedule/run.js
