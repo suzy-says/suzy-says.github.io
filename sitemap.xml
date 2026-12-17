@@ -1,9 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://suzy-says.github.io/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://suzy-says.github.io/cute-horror-games/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suzy-says.github.io/psychological-horror-games/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suzy-says.github.io/rule-based-horror-games/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suzy-says.github.io/stealth-horror-games/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suzy-says.github.io/survival-horror-games/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suzy-says.github.io/papers-please/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/the-happyhills-homicide/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/sonic-exe-one-last-round/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/granny/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/zoonomaly/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/dead-plate/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/fears-to-fathom/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/backrooms-primal/</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/pacify/</loc><lastmod>2026-09-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/bloodmoney/</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/no-im-not-a-human/</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/thats-not-my-mom/</loc><lastmod>2026-08-08</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/omori/</loc><lastmod>2026-08-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/needy-girl-overdose/</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/ai2u/</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/99-nights-in-the-forest/</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/endoparasitic/</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/the-coffin-of-andy-and-leyley/</loc><lastmod>2026-09-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/granny-3/</loc><lastmod>2026-09-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/do-not-look-at-the-sun/</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/voices-of-the-void/</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/hello-neighbor-welcome-to-raven-brooks/</loc><lastmod>2026-10-15</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/sonic-exe/</loc><lastmod>2026-10-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/little-nightmares-3/</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/thats-not-my-neighbor/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/slay-the-princess/</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/hotel-626/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/mr-hopps-playhouse-2/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/mr-hopps-playhouse-3/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://suzy-says.github.io/luigis-mansion/</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://suzy-says.github.io/about-us/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://suzy-says.github.io/contact-us/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://suzy-says.github.io/privacy-policy/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://suzy-says.github.io/dmca/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://suzy-says.github.io/terms-of-service/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://suzy-says.github.io/suzy-says-walkthrough/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/endings-guide/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/beginner-guide/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/secret-ending/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/endless-mode/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/bug-fixes/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/suzy-explained/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/story-and-theories/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/house-map/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/commands-cheat-sheet/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/price-and-versions/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/system-and-platforms/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/parents-guide/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/verdict/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/news-and-videos/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/suzy-vs-simon/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/mr-hopps-series/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/name-mix-ups/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/similar-games/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://suzy-says.github.io/suzy-says-faq/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
 </urlset>
